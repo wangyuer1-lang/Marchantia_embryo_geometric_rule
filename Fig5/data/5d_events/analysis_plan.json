@@ -1,0 +1,21 @@
+{
+  "scope": "Redesign Fig5 inner/outer analysis with Marchantia daughter volumes and ratios, both outcomes, actual curved-wall centroid distances and radial directions, and paired Osada flat-plane results; no Arabidopsis volume panel.",
+  "cohorts": {
+    "geometry": {
+      "MP_no": 60,
+      "MP_inner": 18,
+      "AT_upper": 32,
+      "AT_lower": 32
+    },
+    "simulation": {
+      "MP_no": 52,
+      "MP_inner": 15,
+      "AT_upper": 14,
+      "AT_lower": 16
+    }
+  },
+  "normalization": "R=(3 mother volume/(4pi))^(1/3)",
+  "direction": "(nearest observed wall point - mother volume centroid) dot inward unit axis / R",
+  "simulation_policy": "Current geometry grouping; explicit curated inner/outer pair IDs take precedence over duplicate node-ID rows independent of outcomes. Retain all rows plus alternative-version sensitivity. Five unmatched source rows not included in primary matched panels.",
+  "stats": "Exact embryo-level paired signed-rank sign permutations; Holm within stated families; descriptive event distributions."
+}

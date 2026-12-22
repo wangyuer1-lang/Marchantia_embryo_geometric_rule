@@ -1,0 +1,655 @@
+{
+  "sources": [
+    {
+      "path": "<local>/events.csv",
+      "sha256": "e664e5935fcb8b9e2977ce3122e4f057e7ec9a024b40ad0f03dec7132c8cd8b7"
+    },
+    {
+      "path": "<local>/events.csv",
+      "sha256": "0308330a918414ec07a3016fe509be693326d7e54ad40a017f4d098952b44767"
+    },
+    {
+      "path": "<local>/geometry_Col0_570_300.npz",
+      "sha256": "a6b69052168391f63d6a612d76f6b331a1a3d60ac11ba7a58969c388d3094b72"
+    },
+    {
+      "path": "<local>/geometry_Col0_570_301.npz",
+      "sha256": "8a2b073316e63513febf6fd1fddddcc914b5bdb14b7ebc6cddea47f35768e13c"
+    },
+    {
+      "path": "<local>/geometry_Col0_570_303.npz",
+      "sha256": "41f6cf2341001ebddbcbbb4dbdb9d0e01e6b9679192985203ba6ce9020f2aaec"
+    },
+    {
+      "path": "<local>/geometry_Col0_570_304.npz",
+      "sha256": "1ef1ba272d2fc91809ac7f1962f6cdb39ed095121c0169f96b4fb92dccb98314"
+    },
+    {
+      "path": "<local>/geometry_Col0_570_307.npz",
+      "sha256": "becd6a0366ece4b8eacf6bc1bac55ad9a96e84b7fee56b023d6b87d8e790bdd1"
+    },
+    {
+      "path": "<local>/geometry_Col0_570_308.npz",
+      "sha256": "20ef1117ad66e17978a8aa7219be8a871e7804996f7af2ab08413d1216ead22a"
+    },
+    {
+      "path": "<local>/geometry_Col0_570_310.npz",
+      "sha256": "5ef562e8efdfea1ca32f4aab504e9fccb604629c8963368d40fc5f7d5bc9f721"
+    },
+    {
+      "path": "<local>/geometry_Col0_570_311.npz",
+      "sha256": "9fc9f7bb289a037ef8fe8a8621e57ff9b4593791995cb678f6f65efb51369328"
+    },
+    {
+      "path": "<local>/geometry_Col0_577_318.npz",
+      "sha256": "867d2e08f4657f2a9533e0056229acc68b2eaeaa65c80f2f6faae9dd72df8dde"
+    },
+    {
+      "path": "<local>/geometry_Col0_577_319.npz",
+      "sha256": "280fbc760ace63b5bcc2e64bf44a8e878bc199dd11c0cbede1be64ce68e7babb"
+    },
+    {
+      "path": "<local>/geometry_Col0_577_321.npz",
+      "sha256": "88a57501f5db43dd9b87201fcb71e10cf2116b3923f32ee5eeea3169b54e58e9"
+    },
+    {
+      "path": "<local>/geometry_Col0_577_322.npz",
+      "sha256": "3d73bf76afb2c37c6123f7c163715899fc8bbc2477539e85c1263598a834df22"
+    },
+    {
+      "path": "<local>/geometry_Col0_577_325.npz",
+      "sha256": "14586870771a50ac47efe4248f97a056dab83f0cc552479e7ba6426ff645fd3b"
+    },
+    {
+      "path": "<local>/geometry_Col0_577_326.npz",
+      "sha256": "ed72cce526a7cea6e3e7cfa42a94510f1c9f3d0d4132527b927c1d3a1e047d59"
+    },
+    {
+      "path": "<local>/geometry_Col0_577_328.npz",
+      "sha256": "9caa9016b0c6849f4a328e1316873cdbbd0c540f1cbc1fc0eccf25b9745dfe3c"
+    },
+    {
+      "path": "<local>/geometry_Col0_577_329.npz",
+      "sha256": "2804ed780b2c2b333183198d34dffbcedf60d8b30b440336e3d6fc8f80ed2cc0"
+    },
+    {
+      "path": "<local>/geometry_Col0_595_20.npz",
+      "sha256": "c11d3cc23833a28496426ffa8b17d484b7952071d1c5ba45634dc042c4cca128"
+    },
+    {
+      "path": "<local>/geometry_Col0_595_21.npz",
+      "sha256": "6c121d3957f67e1741ff728377a94b383ffea6f08c0c951027b24ee6a120fc3f"
+    },
+    {
+      "path": "<local>/geometry_Col0_595_23.npz",
+      "sha256": "47ce192aaf1ff3975d3468b20490f8d2797911b6556ad440f7357a64408c2fae"
+    },
+    {
+      "path": "<local>/geometry_Col0_595_24.npz",
+      "sha256": "2cab2b0701f6f3443b6b56f462550c21aabdd8ea58654cbaa5fe1e3530578070"
+    },
+    {
+      "path": "<local>/geometry_Col0_595_27.npz",
+      "sha256": "c708768dc50556af5eb2322179dc2bf8ee488a3b478ee98fc7695fc99ca15ff3"
+    },
+    {
+      "path": "<local>/geometry_Col0_595_28.npz",
+      "sha256": "d605e6d9ef473411ccb5dbaa81f2b85579be9b979553986ccd48bdb083fd5b0e"
+    },
+    {
+      "path": "<local>/geometry_Col0_595_30.npz",
+      "sha256": "e00b4aa0b74a2207b114044e44fda0ffca27b505ed6f7ca16da91c2957b41225"
+    },
+    {
+      "path": "<local>/geometry_Col0_595_31.npz",
+      "sha256": "6a60c734d90804924eb52acb1b78e2ecea054dd4edbbea3ca91d641792630c5f"
+    },
+    {
+      "path": "<local>/geometry_Col0_632_20.npz",
+      "sha256": "ba8418182cb09b308b9ec860fab94aa79129558bc5f340e90f87e7e1a31263af"
+    },
+    {
+      "path": "<local>/geometry_Col0_632_21.npz",
+      "sha256": "5397a01694d258d8b42a83303958ff77d5be7a5ed6c9b312811481f6e0952dd0"
+    },
+    {
+      "path": "<local>/geometry_Col0_632_23.npz",
+      "sha256": "129ca5d4f3dfb40bd8023c7135115614fecb9409202c4b60114302fef29dae02"
+    },
+    {
+      "path": "<local>/geometry_Col0_632_24.npz",
+      "sha256": "772fae09c87def3e6106862cbeca6874221a64faeb7d3929c40bb0a3828996f8"
+    },
+    {
+      "path": "<local>/geometry_Col0_632_27.npz",
+      "sha256": "fb923c29cd52d34e3b57ac1d044da0805eaa0a55f1b10898effb72a2f6b3018d"
+    },
+    {
+      "path": "<local>/geometry_Col0_632_28.npz",
+      "sha256": "e77971b07eac7b8dff75cf2e568243ec1443b4dd815c3204e6f63ed6544e9b27"
+    },
+    {
+      "path": "<local>/geometry_Col0_632_30.npz",
+      "sha256": "606b2bdfa8a908f68ef86cee53dc829896ec49a431604e7ff06470339c94829b"
+    },
+    {
+      "path": "<local>/geometry_Col0_632_31.npz",
+      "sha256": "be10511e8182162ca7cff4e093e6f21580d73d71347b3947b350c693437d9bdc"
+    },
+    {
+      "path": "<local>/geometry_Col0_654_354.npz",
+      "sha256": "a0d90a55dd8d801750a818ae4498f2a758e2725a137cede8b3fe3044a46d7c94"
+    },
+    {
+      "path": "<local>/geometry_Col0_654_355.npz",
+      "sha256": "3a086d7e3d12c8d169714d824bbe16d7936934c3d16a2b1cbaaf1317f0126bd6"
+    },
+    {
+      "path": "<local>/geometry_Col0_654_357.npz",
+      "sha256": "c361d5345aa8bc3328ebc7d0b41b4a80c5e83db49d0a5c650207c7f310081c0d"
+    },
+    {
+      "path": "<local>/geometry_Col0_654_358.npz",
+      "sha256": "3ca8f8b63af7d16bf008d7e92ff92c376c60339b754f2146f8ad26df239f7212"
+    },
+    {
+      "path": "<local>/geometry_Col0_654_361.npz",
+      "sha256": "d297ea938bd8ac2e8cb7c7feaaf13b5e5e1b6af303e277f6f0dcd28ca4721dae"
+    },
+    {
+      "path": "<local>/geometry_Col0_654_362.npz",
+      "sha256": "92beac688b193961c157bc92a6090c1417d4a0d2a0626c36e3ee83426bc6acf9"
+    },
+    {
+      "path": "<local>/geometry_Col0_654_364.npz",
+      "sha256": "3f3fd8f3a17f73f81ffc839a770c49609551d016a48482493779c7fc44c29831"
+    },
+    {
+      "path": "<local>/geometry_Col0_654_365.npz",
+      "sha256": "26de4d6b5599428874ed4413baa434d0438c272752fb6978be841ee4f11198a5"
+    },
+    {
+      "path": "<local>/geometry_Col0_671_336.npz",
+      "sha256": "8f0bb411588f7362f2deb4d673005b182f911cd0d82e262e5b8770a7034bad4b"
+    },
+    {
+      "path": "<local>/geometry_Col0_671_337.npz",
+      "sha256": "fe29fe412abf96a1a1b77a172d07d41f08eae050f35da36a85c07d27c66f02d1"
+    },
+    {
+      "path": "<local>/geometry_Col0_671_339.npz",
+      "sha256": "63e76297db36d9ff2ac9d7f6a919d8762fe79bcb64ece7eba1a4c39c1c966287"
+    },
+    {
+      "path": "<local>/geometry_Col0_671_340.npz",
+      "sha256": "93db0e1446cdb4a2167a6380a473338364c9e258106636e7015a2d343990b20b"
+    },
+    {
+      "path": "<local>/geometry_Col0_671_343.npz",
+      "sha256": "88dabcb202e187e47dd48a8b7872c4b8e0f55f7bda51b7cd91d67216943a8a6d"
+    },
+    {
+      "path": "<local>/geometry_Col0_671_344.npz",
+      "sha256": "0a304cfdfc57e80fb24ca2e646545660a5850ac0e9b5797b0f85dfe8ad3d159b"
+    },
+    {
+      "path": "<local>/geometry_Col0_671_346.npz",
+      "sha256": "07811b5bb70135717fe84a619a90cbcd847d522228288c6e85c54708e06b8318"
+    },
+    {
+      "path": "<local>/geometry_Col0_671_347.npz",
+      "sha256": "423228819697a5fccc81a8c45469b0ebe716cff9311394952f8e6f791284e414"
+    },
+    {
+      "path": "<local>/geometry_Col_001_246.npz",
+      "sha256": "e16b718918753cdfb41cc39b95bf8fe7d6900a2cf92148c7dac6a31234b8b3c0"
+    },
+    {
+      "path": "<local>/geometry_Col_001_247.npz",
+      "sha256": "b6171e15ba04a92fd0e5a6b251efd72da48ac3d76d82e7a8a02b8edffbacdfdf"
+    },
+    {
+      "path": "<local>/geometry_Col_001_249.npz",
+      "sha256": "68523913173cb4edb54a79977f390f8756afbc98354a6f6284dc19dba6131ccb"
+    },
+    {
+      "path": "<local>/geometry_Col_001_250.npz",
+      "sha256": "ae20305081f2dcaf438f7885f21daef0058ed044628080a50e43be8cca9e6852"
+    },
+    {
+      "path": "<local>/geometry_Col_001_253.npz",
+      "sha256": "c25c74c42893a9db34a962bf6fe6585023ea481d6108b6c46c3fbcff44f71c7a"
+    },
+    {
+      "path": "<local>/geometry_Col_001_254.npz",
+      "sha256": "512378675a8d4834d48df605b4d59f4114895dbff0cf861ebc0fcb84c5993075"
+    },
+    {
+      "path": "<local>/geometry_Col_001_256.npz",
+      "sha256": "0d32c18212d35228faf6c4c31f56286fedd7ae21734b28c4ca054628eb856fc8"
+    },
+    {
+      "path": "<local>/geometry_Col_001_257.npz",
+      "sha256": "69aac1378f518f7aa9745789540c8f2d7cb9c12008dc7c2ed58632bf84f8a299"
+    },
+    {
+      "path": "<local>/geometry_Col_004_282.npz",
+      "sha256": "fc360c0959fb2bd828317e9e981c55d69c88d73ac029f38f9999f52400a194ca"
+    },
+    {
+      "path": "<local>/geometry_Col_004_283.npz",
+      "sha256": "3fbd588a8b4bbdffc824863c0cc77c90c5f7675ae53f71c1f44c4ba7fde66763"
+    },
+    {
+      "path": "<local>/geometry_Col_004_285.npz",
+      "sha256": "176cbad4d007ee5a61f9195217da1f8005e88f99a0ba453f865b82c8773f8365"
+    },
+    {
+      "path": "<local>/geometry_Col_004_286.npz",
+      "sha256": "dd4fb8d4260bfd9a954d7c37d52b66ae7a62fbda02645f7727d5b16e8af946d0"
+    },
+    {
+      "path": "<local>/geometry_Col_004_289.npz",
+      "sha256": "bcf32643702faf0b78c0c81283d5ba858d3582f846eb598af1871a0b74ce74bf"
+    },
+    {
+      "path": "<local>/geometry_Col_004_290.npz",
+      "sha256": "ac5540fde26212e49ee9bf32a59f7679b1c249dd647a455c9c11309291813be3"
+    },
+    {
+      "path": "<local>/geometry_Col_004_292.npz",
+      "sha256": "7ce3982d95b291e7e4830947af4744094d1aa143c54b376dabf35f1c9c687eee"
+    },
+    {
+      "path": "<local>/geometry_Col_004_293.npz",
+      "sha256": "644585006fc4517368f9ef0afca435a526206e284e66acbc45c0d878903577e6"
+    },
+    {
+      "path": "<local>/geometry_250711_13-5_A1_20.npz",
+      "sha256": "73491f21a50a77408d72acd3eb8e8807d8bdb9bc164b19481e16a273889e124f"
+    },
+    {
+      "path": "<local>/geometry_250711_13-5_A1_21.npz",
+      "sha256": "3fcf8032ea42a9352da42c9a75072fba57467d858a5c4889b9e96dbffad41edb"
+    },
+    {
+      "path": "<local>/geometry_250711_13-5_A1_23.npz",
+      "sha256": "b8299bd6950c8dd565e70b19d6d8ac5be0a7a6d04fcaf8c07ebd0bf94e63ab7d"
+    },
+    {
+      "path": "<local>/geometry_250711_13-5_A1_24.npz",
+      "sha256": "a21bf84691f28261cfdea1a187ec48e7e288eaabbdbae54fe38a78cb13fd8d60"
+    },
+    {
+      "path": "<local>/geometry_250711_13-5_A1_27.npz",
+      "sha256": "616b40ed26aa2c7811443c799c8e6fdc3869dfaec0fb66457a2bb5ff6350c74b"
+    },
+    {
+      "path": "<local>/geometry_250711_13-5_A1_28.npz",
+      "sha256": "79dee3e877fb43d1c5fcb7f44eab44a2949abd5da7a2743a32ad214c74b385ca"
+    },
+    {
+      "path": "<local>/geometry_250711_13-5_A1_30.npz",
+      "sha256": "2a698d4e9193a2fd767279bd29fd72c13b10d35b4921daa9a07838cf43701e72"
+    },
+    {
+      "path": "<local>/geometry_250711_13-5_A1_31.npz",
+      "sha256": "00fc21a8ccab0c2195574f2b8dd575c16e22edd705717e7e18157fff3b2be22e"
+    },
+    {
+      "path": "<local>/geometry_250711_3-5_A1_20.npz",
+      "sha256": "a07c37853e0e7f06cce99c7e383c9e79f7c5b9c140f0af94db75464d3b800fad"
+    },
+    {
+      "path": "<local>/geometry_250711_3-5_A1_21.npz",
+      "sha256": "ef4f4eab2e9fd448fb04d0405966965202b6cf93a7907c6c546194f660299c69"
+    },
+    {
+      "path": "<local>/geometry_250711_3-5_A1_23.npz",
+      "sha256": "72b30e02dcd463d789690860fc416c8ed312131d4296cd9c0ca773fc43e29ec4"
+    },
+    {
+      "path": "<local>/geometry_250711_3-5_A1_24.npz",
+      "sha256": "8866e1168fd1b07045b0a643d6ef2308544e09167d15200af27197ba6629aedd"
+    },
+    {
+      "path": "<local>/geometry_250711_3-5_A1_27.npz",
+      "sha256": "fba0428dfa4baed90a1d1a8680f53cae09c25fc6edf9fc37396afc3ebb874a80"
+    },
+    {
+      "path": "<local>/geometry_250711_3-5_A1_28.npz",
+      "sha256": "af4b10166f007383a1df3fbf31caecedd0c014f7ba76964bb6e4d2135b622524"
+    },
+    {
+      "path": "<local>/geometry_250711_3-5_A1_30.npz",
+      "sha256": "9c6996f9ed72c2b8c490017b2637b071e57bc2fd47eeee4e0a571bc2e487e779"
+    },
+    {
+      "path": "<local>/geometry_250711_3-5_A1_31.npz",
+      "sha256": "316182ba9326770a210022e7a87d01ef24784dd4b132e4b5568bd5f3cd3ede4b"
+    },
+    {
+      "path": "<local>/geometry_250711_5-5_A1_37.npz",
+      "sha256": "9d93b036a30d4b43f845bb3fc8b5173f1f291817d97a9d15e436f83eb39dc404"
+    },
+    {
+      "path": "<local>/geometry_250711_5-5_A1_38.npz",
+      "sha256": "5152366a5eedf2bcca9c57cd3b47ec78f373af42e4e4b3769001a3717ba2688f"
+    },
+    {
+      "path": "<local>/geometry_250711_5-5_A1_40.npz",
+      "sha256": "f9d6c00c1c3ec00437fdbddcceedaa0f14010a2aac56b78a834658d210cdaf27"
+    },
+    {
+      "path": "<local>/geometry_250711_5-5_A1_41.npz",
+      "sha256": "59d871d8da611c3637fad068bb40bc065f61b0f1f48e2a5849f6db362445a0eb"
+    },
+    {
+      "path": "<local>/geometry_250711_5-5_A1_44.npz",
+      "sha256": "ac4a49c2c0d1a329c82d2fbaf2a5bba2cdf4a86991a0fa3324ccf766edb49e53"
+    },
+    {
+      "path": "<local>/geometry_250711_5-5_A1_45.npz",
+      "sha256": "05ef9f0c3adf28104b7fb258720688611b27fab3bc742310c80c8139b1521f65"
+    },
+    {
+      "path": "<local>/geometry_250711_5-5_A1_47.npz",
+      "sha256": "dbe7818e395a30dc0d35574df5d04e10ff347737e03a426910a2a3e23a157997"
+    },
+    {
+      "path": "<local>/geometry_250711_5-5_A1_48.npz",
+      "sha256": "b9735f932953d6f4536680e6de7ea583799550ec3c0da36c4391668d1254ff8b"
+    },
+    {
+      "path": "<local>/geometry_250711_6-5_A1_97.npz",
+      "sha256": "2187bb46fdeb994772e7367cdc158cfcb37b7fccafad49b85cc25c04c2b37934"
+    },
+    {
+      "path": "<local>/geometry_250711_6-5_A1_98.npz",
+      "sha256": "f708646163df307d09527962cd31fc05af18abeddf24b5f62dbe54605fa3333d"
+    },
+    {
+      "path": "<local>/geometry_250711_6-5_A1_104.npz",
+      "sha256": "c6023952c641cb921c7ad76d2e1f0e747554173701b317e0bbd62dd4f19b89e2"
+    },
+    {
+      "path": "<local>/geometry_250711_6-5_A1_105.npz",
+      "sha256": "c01a8ac7c924cbb473e39c7c12f4b686ef77c1f5d0ca28ba174a27e435178496"
+    },
+    {
+      "path": "<local>/geometry_250711_6-5_A1_107.npz",
+      "sha256": "7b2952c045469771c9d7fdc615493c0f9fd74c41da6db2af950825f8f31c7385"
+    },
+    {
+      "path": "<local>/geometry_250711_6-5_A1_108.npz",
+      "sha256": "c009bf01061404932e0f501b2d34fe75b1e4de73eaa985b869cd90a21a137fc4"
+    },
+    {
+      "path": "<local>/geometry_250711_9-5_A1_20.npz",
+      "sha256": "77930c6bc68a2a708abe1f003465af7bfc574fe89ccc6d4550aa4a76146c3622"
+    },
+    {
+      "path": "<local>/geometry_250711_9-5_A1_21.npz",
+      "sha256": "4f31bcc75c7246ec43c01452bfa6dea688a5eb96909e51a468e40741a481a42e"
+    },
+    {
+      "path": "<local>/geometry_250711_9-5_A1_23.npz",
+      "sha256": "860af7df937dbe4311e4574d058c8bade04ed273b9bd56b62469d324fbcfc906"
+    },
+    {
+      "path": "<local>/geometry_250711_9-5_A1_24.npz",
+      "sha256": "555757bc8826298c7b97fa1ff7f9518b3294da1bc95d77cedc6cf85672b767a6"
+    },
+    {
+      "path": "<local>/geometry_250711_9-5_A1_27.npz",
+      "sha256": "8540bb8f2c2224dc651ee91384ebd9a0ced7feb316efe9531faa8bdd4f28ac84"
+    },
+    {
+      "path": "<local>/geometry_250711_9-5_A1_28.npz",
+      "sha256": "2ec10607b5356dbe726e055ed660b331a88b460013ce6d83327dde9ae67ae1db"
+    },
+    {
+      "path": "<local>/geometry_250711_9-5_A1_30.npz",
+      "sha256": "821176a45fb88ca457beaf9ddcebbe99cadc5ab07d7577b3057cde5192693d22"
+    },
+    {
+      "path": "<local>/geometry_250711_9-5_A1_31.npz",
+      "sha256": "784a38aed62c6e9d37fc26cc753247f6fc8ddb7f05de379b59beece9004184b0"
+    },
+    {
+      "path": "<local>/geometry_251203_f15_A1_209.npz",
+      "sha256": "991fe0b1c54e7d4059364522ce7d376f2291accdd97b54b433ce1e14d312eebb"
+    },
+    {
+      "path": "<local>/geometry_251203_f15_A1_210.npz",
+      "sha256": "7e07853cb84d7e4be763cb1388015cd0c4920762fccf5eaab6f603a91ef58239"
+    },
+    {
+      "path": "<local>/geometry_251203_f15_A1_212.npz",
+      "sha256": "d2af22182be3c21fa8495845b9f55c7e641de062a59f563cd2a5df45147333b7"
+    },
+    {
+      "path": "<local>/geometry_251203_f15_A1_213.npz",
+      "sha256": "20d83d822808f445e6be14edb2bc4d49df4078470f0aec37b2eaff44578f74bc"
+    },
+    {
+      "path": "<local>/geometry_251203_f15_A1_216.npz",
+      "sha256": "e3222a6c99c0501b9a76279377b4f10b3c3de5d82277a6182e34b344db0adfaf"
+    },
+    {
+      "path": "<local>/geometry_251203_f15_A1_217.npz",
+      "sha256": "f4e4dc7f100621c0c2336ac3c61b18a4bb568986f967e3ba121fb9e7c9823fa9"
+    },
+    {
+      "path": "<local>/geometry_251203_f15_A1_219.npz",
+      "sha256": "ba04b31f95fd6b1e4b05fe125b5cbf9906345a083e19d6daf6a23df9d15e73cd"
+    },
+    {
+      "path": "<local>/geometry_251203_f15_A1_220.npz",
+      "sha256": "06377d8546b5aebb2bdb8f3e3eec212eb13048ca078639a8af218f91df1ef775"
+    },
+    {
+      "path": "<local>/geometry_251203_f17_A1_37.npz",
+      "sha256": "457331a3a36d8f153677157a075305a47a7eecea6466426d8385c5d3ad1e793e"
+    },
+    {
+      "path": "<local>/geometry_251203_f17_A1_38.npz",
+      "sha256": "b081c3d71ae915ec2e3014c67cbd12176046a791b58da582cda081324bd74963"
+    },
+    {
+      "path": "<local>/geometry_251203_f17_A1_40.npz",
+      "sha256": "f2772fad15854eb6095acaa38064472fe2aa6e7acc5313745557c72cca5913e8"
+    },
+    {
+      "path": "<local>/geometry_251203_f17_A1_41.npz",
+      "sha256": "f929783178f4864f633b11c0efddd9e3d0b2bbf9728040f07e3865e6ba5e4cbd"
+    },
+    {
+      "path": "<local>/geometry_251203_f17_A1_44.npz",
+      "sha256": "dd981efd96e06c116a38caae3904323eeb245134ba23139e64a20c800037404b"
+    },
+    {
+      "path": "<local>/geometry_251203_f17_A1_45.npz",
+      "sha256": "200daf6394401e543a8dc72b8f5bd2aafc6ccc9f98509b1abda3d002150d5879"
+    },
+    {
+      "path": "<local>/geometry_251203_f17_A1_47.npz",
+      "sha256": "e1d2508d0695ed4b7fee11ff68f33211480cde7793b69b8bc2034fa8f55d0bb1"
+    },
+    {
+      "path": "<local>/geometry_251203_f17_A1_48.npz",
+      "sha256": "7434752bb1d42190142d67d6726f71d4747f7306d1ac808fa4b02b6a0c110067"
+    },
+    {
+      "path": "<local>/geometry_251203_f19_A1_108.npz",
+      "sha256": "097a86d7c66049b680d10a41044355a2875f88d91f69529c5763a9a41202213a"
+    },
+    {
+      "path": "<local>/geometry_251203_f19_A1_109.npz",
+      "sha256": "be7be49e6fdad80a2f3eeaa35478a693833ec391b59dc4a41e750cfba7bdafc2"
+    },
+    {
+      "path": "<local>/geometry_251203_f19_A1_111.npz",
+      "sha256": "bd10790859b6e801d6b7a566a3d6d9e80c2548ea8c9b9737f6af3fdcddcf67fe"
+    },
+    {
+      "path": "<local>/geometry_251203_f19_A1_112.npz",
+      "sha256": "5c2aa6fc8419ae753e8b9c4a43a0edcbff28bcc5ce7a32371c75c7c713e413fd"
+    },
+    {
+      "path": "<local>/geometry_251203_f19_A1_115.npz",
+      "sha256": "dcf1902036ad40044fc2a2215ab257140087b347f1da9abd68706f9b6fbf5730"
+    },
+    {
+      "path": "<local>/geometry_251203_f19_A1_116.npz",
+      "sha256": "835d13f43ca46cd4c38920d4572659b0bae4a992a0588505024ef873f306f41a"
+    },
+    {
+      "path": "<local>/geometry_251203_f19_A1_118.npz",
+      "sha256": "2db031a0075d14f524fb16556258fd442c9a9d253915ae82fe6151cb236eda9c"
+    },
+    {
+      "path": "<local>/geometry_251203_f19_A1_119.npz",
+      "sha256": "383f6605a64321a1a5ef439244711ca88f2975c2fa9dd63a7459bd16056cb039"
+    },
+    {
+      "path": "<local>/geometry_251203_f21_A1_227.npz",
+      "sha256": "86d9125a0adf7093b3424d4f9e14931b6378bdd3f1e50370c0a95d4006cdc8a8"
+    },
+    {
+      "path": "<local>/geometry_251203_f21_A1_228.npz",
+      "sha256": "2e301e581bec8ba3833b42e578b886634def78576c7f8450fea0a9870b89cf65"
+    },
+    {
+      "path": "<local>/geometry_251203_f21_A1_230.npz",
+      "sha256": "4d1bb52effce2e9d243298fa662516f4f3230301405572e6b2e67d17afc94e51"
+    },
+    {
+      "path": "<local>/geometry_251203_f21_A1_231.npz",
+      "sha256": "e6827d44a4d1e8a9f652d324959b6ac0c45d93e57b63eca5d3862d20cb9e9a1b"
+    },
+    {
+      "path": "<local>/geometry_251203_f21_A1_234.npz",
+      "sha256": "108b8300f71c13bb04849f1cb8223032d78459970680e9d93b2a19e5290344b9"
+    },
+    {
+      "path": "<local>/geometry_251203_f21_A1_235.npz",
+      "sha256": "551013ff6710eca93371cbd59c362796ad626901f1e9f7d576aee4ea02c6cfd2"
+    },
+    {
+      "path": "<local>/geometry_251203_f21_A1_237.npz",
+      "sha256": "3357894d7b8cc8ede29b50ca9c0d81b52fb2376537d5ff26cfbb862cbd2e114f"
+    },
+    {
+      "path": "<local>/geometry_251203_f21_A1_238.npz",
+      "sha256": "64b72e57e5546c6a4c40d8b86233b72e7d5e4585140a4f0d7dd1b96c35b0db5a"
+    },
+    {
+      "path": "<local>/geometry_251203_f27_A1_158.npz",
+      "sha256": "5129388f67a223e420ebd342cb4ba2ef19f4ae246c95d13583ed098ede6a89ec"
+    },
+    {
+      "path": "<local>/geometry_251203_f27_A1_159.npz",
+      "sha256": "286b2ac0805400371f6e152c7efcfa4c39a6ad3bd1796d85f82a85828bdc866f"
+    },
+    {
+      "path": "<local>/geometry_251203_f27_A1_161.npz",
+      "sha256": "4ea51545c6ef69a402754e192c8f9b6ae509595fefb0ff6dd70f81d1dcd7a66a"
+    },
+    {
+      "path": "<local>/geometry_251203_f27_A1_162.npz",
+      "sha256": "abe97725be76f14f164e64fb7b803311a00f542135a4e80d19ff827b7cbaf46f"
+    },
+    {
+      "path": "<local>/geometry_251203_f27_A1_165.npz",
+      "sha256": "c2b8c8fa57bb6c4ce28a4b31019fa6c0680a126006e7ed3f0f87a72d5face2f9"
+    },
+    {
+      "path": "<local>/geometry_251203_f27_A1_166.npz",
+      "sha256": "8199ac0aa14fe530955460aad9fa23f6c059ed0be9350332d0d58f805345657e"
+    },
+    {
+      "path": "<local>/geometry_251203_f27_A1_168.npz",
+      "sha256": "49adc4db0dd069e2586099dc8bcdcf57ccc12d54f3eb851bc5097cbdcb623c18"
+    },
+    {
+      "path": "<local>/geometry_251203_f27_A1_169.npz",
+      "sha256": "7e16c1e21f984d0a88204c9cb8bc4b8b78da72460ad0d6e01162963ffd00dbf1"
+    }
+  ],
+  "meshes": [
+    {
+      "file": "<local>/16c_Col0_570.vtu",
+      "sha256": "fa1c2fe743317d97804698b95cd7859bdab97e6653e3054a6d94ee18cf753389"
+    },
+    {
+      "file": "<local>/16c_Col0_577.vtu",
+      "sha256": "e6cebe48fbad7506bc5bd9198120e1f567c46f8305c8c45aeb08184a3a4877c3"
+    },
+    {
+      "file": "<local>/16c_Col0_595.vtu",
+      "sha256": "34d3466221a75837279313ff597691f9576eb909604bd34e6f4a78d37465d547"
+    },
+    {
+      "file": "<local>/16c_Col0_632.vtu",
+      "sha256": "d1ab259e131d671892b3eb1ac7d7dcf8e41a1acfee5eb7826c3e8a74f393a1ae"
+    },
+    {
+      "file": "<local>/16c_Col0_654.vtu",
+      "sha256": "5df91160768ffd655166ea744cd1332535a2e4e9e58377c67e8ac8bc4b99465b"
+    },
+    {
+      "file": "<local>/16c_Col0_671.vtu",
+      "sha256": "1191546c6b2ffee8a2c08b2edb86c9270a01219eb3925d9d8f9e7c90f9077d8f"
+    },
+    {
+      "file": "<local>/16c_Col_001.vtu",
+      "sha256": "1beea5f00807f03f228c29fe5892f8e2074e4216f90884fe196d9e5b12fbbd27"
+    },
+    {
+      "file": "<local>/16c_Col_004.vtu",
+      "sha256": "09a070569336e5ca025a40ea7e4a32fb2969c73607c26671a73bac3c1c0cb521"
+    },
+    {
+      "file": "<local>/16 cell_250711_13-5_A1.vtu",
+      "sha256": "1272c6722bff2b36b81f2623047f8498ebc7176623f94ab41f90bf9fdbfaed99"
+    },
+    {
+      "file": "<local>/16 cell_250711_3-5_A1.vtu",
+      "sha256": "f9ead3602a398d3e83a8d155a20a3875ab4faeffdbe5047311e97afd77d6d36f"
+    },
+    {
+      "file": "<local>/16 cell_250711_5-5_A1.vtu",
+      "sha256": "d8138ba17cc8b507b6daf50127cb5880a14bf6cee2bd907374b29db14197748a"
+    },
+    {
+      "file": "<local>/16 cell_250711_6-5_A1_cleaned.vtu",
+      "sha256": "67ff43dcbcd52192e6db4ec3475f330672c52954581a95ef86fd497584c8f329"
+    },
+    {
+      "file": "<local>/16 cell_250711_9-5_A1.vtu",
+      "sha256": "f0e07b0dd5b84530cfddb6318e6bea00221dc10605010f018f237f890a6e7c56"
+    },
+    {
+      "file": "<local>/16 cell_251203_f15_A1.vtu",
+      "sha256": "8611fba5ce760ea4fbe3edacf07f7a9ce7cd877093060a06fa0c70f33d0c117f"
+    },
+    {
+      "file": "<local>/16 cell_251203_f17_A1.vtu",
+      "sha256": "fe0bb094717c64d12805e86df810348431de69201d759d187d3d5fe405cb3643"
+    },
+    {
+      "file": "<local>/16 cell_251203_f19_A1_cleaned.vtu",
+      "sha256": "78ed3d879edf20d805a7eb83769b20ca22875b818cdf8cacccfc93d327ff13c9"
+    },
+    {
+      "file": "<local>/16 cell_251203_f21_A1_cleaned.vtu",
+      "sha256": "b271891a88a7f9db37460cd68eda3e3964afe9d01c2d59270cf42fc659dfaf9c"
+    },
+    {
+      "file": "<local>/16 cell_251203_f27_A1.vtu",
+      "sha256": "e4ad6703ccbe4c33561addad8f6715958dafea41fa8c1669dffdc52a5bd15673"
+    }
+  ],
+  "method": "Retrospective mother volume centroid; nearest point on actual shared triangular interface. Radial projection along saved inward axis. No fitted plane substituted for primary centroid distance."
+}

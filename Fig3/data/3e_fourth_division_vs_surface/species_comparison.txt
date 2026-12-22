@@ -1,0 +1,26 @@
+8-to-16 division plane vs epidermal surface: Arabidopsis vs Marchantia
+==========================================================================
+0 deg = plane parallel to the epidermis (periclinal, makes an inner cell)
+90 deg = plane perpendicular to it (anticlinal, both daughters stay outer)
+
+Arabidopsis  embryos=  8  events= 64  median= 14.4 deg  IQR 3.4-22.8  range 0.6-28.0
+    periclinal    64  (100.0%)
+    oblique        0  ( 0.0%)
+    anticlinal     0  ( 0.0%)
+Marchantia   embryos= 10  events= 79  median= 74.0 deg  IQR 47.7-82.9  range 4.3-89.4
+    periclinal    18  (22.8%)
+    oblique        8  (10.1%)
+    anticlinal    53  (67.1%)
+
+Mann-Whitney on the angle: U=606, p=6.24e-15
+periclinal fraction: Arabidopsis 100.0% of 64, Marchantia 22.8% of 79
+
+per embryo, number of periclinal divisions out of the round
+  Arabidopsis  Col0_570=8, Col0_577=8, Col0_595=8, Col0_632=8, Col0_654=8, Col0_671=8, Col_001=8, Col_004=8
+               mean 8.00 of 8, range 8-8
+  Marchantia   250711_13-5_A1=2, 250711_3-5_A1=2, 250711_5-5_A1=0, 250711_6-5_A1=4, 250711_9-5_A1=3, 251203_f15_A1=4, 251203_f17_A1=1, 251203_f19_A1=2, 251203_f21_A1=0, 251203_f27_A1=0
+               mean 1.80 of 8, range 0-4
+
+consistency between embryos (spread of the per-embryo median angle)
+  Arabidopsis  per-embryo medians 11.5-15.8 deg  (spread 4.4)
+  Marchantia   per-embryo medians 18.0-83.8 deg  (spread 65.8)

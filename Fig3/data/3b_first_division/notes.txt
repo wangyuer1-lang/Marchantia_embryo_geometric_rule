@@ -1,0 +1,28 @@
+Two separate measurements on matching 0–90 degree axes. Descriptive comparison only; no between-species significance test.
+Marchantia: n=29 embryos. Angle between the fitted first-division wall NORMAL and the body axis. This preserves the existing Fig. 3c data and definition (zero means a transverse first wall). Source: <local>/Fig_angle_histogram_data_raw_2cell_G1.csv
+Arabidopsis: PRELIMINARY newly computed estimates, n=10 apical 2-cell embryos. Acute angle between the first apical daughter interface and the retained basal surface of the embryo proper, used as a proxy for the zygotic first wall. These are not a previously validated angle table and need biological review before publication.
+Methods: calibrated 3D label voxels; area-weighted least-squares plane at the shared daughter interface; basal side identified from original fluorescence stacks (suspensor on +image Y in these samples). Central basal cap selected independently of the daughter-interface orientation, elliptical radius 0.65 of the XZ half-extents. RANSAC plane residual tolerance 0.6 micrometre, followed by least-squares fitting. Exploratory quality screen: any basal-side crop contact, basal fit support below 90 percent, or over 3 degrees variation across central-cap radii 0.5, 0.6, 0.7, 0.8 excludes the sample. These are exploratory screen choices, not a validated error threshold. Direct inspection of central XY and ZY raw sections checked the retained basal reference. A cropped base must never be interpreted as the first wall.
+Violin: Gaussian KDE, Scott bandwidth, trimmed to observed minimum and maximum. Box: first and third quartiles and median; whiskers: observed range; points: all embryos. Violin widths normalized separately; point jitter is display only.
+No 90-degree complement is applied. The two y-axis quantities differ and should not be treated as the same response variable.
+
+Marchantia raw angles (degrees): 17.80985217, 21.47818604, 1.21568195, 6.31411601, 8.33426139, 3.44684988, 66.31820269, 52.54381887, 59.29714767, 20.03763946, 10.77758410, 40.00666805, 37.81557121, 7.54321228, 10.25553564, 3.85363005, 62.12521801, 12.09569657, 70.29134253, 81.68307739, 54.94240706, 85.30869054, 14.28790771, 17.81775157, 20.88802970, 4.04672822, 9.59686966, 9.95189870, 7.63202878
+Arabidopsis included estimates:
+At_Embryo_2cell_Col0_528: 84.06483159 degrees
+At_Embryo_2cell_Col0_551: 85.16936446 degrees
+At_Embryo_2cell_Col0_554: 87.51180468 degrees
+At_Embryo_2cell_Col0_647: 87.72573385 degrees
+At_Embryo_2cell_Col0_679: 89.02787717 degrees
+At_Embryo_2cell_Col0_686: 87.07751866 degrees
+At_Embryo_2cell_Col0_697: 88.10384425 degrees
+At_Embryo_2cell_Col0_700: 89.53271379 degrees
+At_Embryo_2cell_Col0_704: 88.60361731 degrees
+At_Embryo_2cell_Col_107: 87.84652357 degrees
+Arabidopsis excluded:
+At_Embryo_2cell_Col0_696: Manual exclusion after image review: incompletely resolved division wall and watershed-completed interface; abnormal specimen suspected.
+At_Embryo_2cell_Col0_532: basal-side crop contact
+At_Embryo_2cell_Col0_651: basal reference sensitive to cap extent
+At_Embryo_2cell_Col0_661: basal-side crop contact
+At_Embryo_2cell_Col0_681: basal-side crop contact; basal reference sensitive to cap extent
+At_Embryo_2cell_Col0_692: basal-side crop contact
+Analysis and diagnostic files: <local>/violin-comparison; scripts: <local>/apical2_measure.py
+Exclusion review on 2026-10-06: it was suspected that Col0_696 may have been processed during ongoing division; this explanation is unconfirmed. The original images, labels and measured angle are retained. Exclusion was decided after inspecting the data and images. Remaining Arabidopsis n=10, median=87.78612871 degrees.

@@ -1,0 +1,103 @@
+group,stage,embryo,length_um,volume_um3
+Live,2cell,2 cell_250407_1_A1,73.79,64686.2
+Live,2cell,2 cell_250407_3_A1,62.99,50171.2
+Live,2cell,2 cell_250407_4_A1,61.4,53325.2
+Live,2cell,2 cell_250407_5_A1,67.79,42118.5
+Live,2cell,2 cell_250627_7_A1,64.01,49463.3
+Live,2cell,2 cell_250707_1_A1,64.71,52439.6
+Live,2cell,2 cell_250711_1-2_A1,60.17,53566.1
+Live,2cell,2 cell_250711_1-4_A1,62.28,64156.3
+Live,2cell,2 cell_250711_1_A1,62.61,52872.1
+Live,2cell,2 cell_250711_2-4_A1,59.8,51733.5
+Live,2cell,2 cell_250711_2-6_A1,71.46,66811.0
+Live,2cell,2 cell_250711_3-4_A1,54.82,53357.7
+Live,2cell,2 cell_250711_4-2_A1,54.33,47501.6
+Live,2cell,2 cell_250711_5-3_A1,59.88,51743.1
+Live,2cell,2 cell_250711_6-2_A1,62.42,57811.2
+Live,2cell,2 cell_250909_1_AX,55.49,51321.5
+Live,2cell,2 cell_251018_1_A1,67.79,64963.9
+Live,2cell,2 cell_251018_2_A1,63.62,55735.9
+Live,2cell,2 cell_251018_4_A1,54.84,47201.9
+Live,2cell,2 cell_251018_9_A1,58.29,57448.3
+Live,2cell,2 cell_251024_11_A1,73.01,58294.4
+Live,2cell,2 cell_251024_13_A1,58.6,56856.7
+Live,2cell,2 cell_251024_16_A1,60.93,52449.8
+Live,2cell,2 cell_251024_19_A1,51.1,47315.6
+Live,2cell,2 cell_251126_2_A1,68.96,61263.4
+Live,2cell,2 cell_251126_4_A1,71.18,76517.2
+Live,2cell,2 cell_251202_1_A1,57.92,56576.6
+Live,2cell,2 cell_251202_4_A1,57.28,54849.4
+Live,2cell,2 cell_251202_5_A1,56.67,60580.3
+Live,4cell,4 cell_250711_10-2_A1,58.92,57918.6
+Live,4cell,4 cell_250711_2_A1,56.1,49816.9
+Live,4cell,4 cell_250711_3-2_A1,65.69,62965.6
+Live,4cell,4 cell_250711_4-4_A1,54.02,56629.7
+Live,4cell,4 cell_250711_4_A1,59.54,51632.3
+Live,4cell,4 cell_250711_6-4_A1,56.75,53900.3
+Live,4cell,4 cell_250711_8-4_A1,57.26,52111.3
+Live,4cell,4 cell_250909_4-2_AX,55.71,48396.9
+Live,4cell,4 cell_250909_5-2_AX,58.83,49014.6
+Live,4cell,4 cell_251022_4_A1,55.11,60657.1
+Live,4cell,4 cell_251022_7_A1,62.9,56233.1
+Live,4cell,4 cell_251024_12_A1,54.17,63369.1
+Live,4cell,4 cell_251024_14_A1,55.82,58451.9
+Live,4cell,4 cell_251024_15_A1,50.42,46553.4
+Live,4cell,4 cell_251024_17_A1,56.82,53161.8
+Live,4cell,4 cell_251024_1_A1,54.07,59936.2
+Live,4cell,4 cell_251024_2_A1,63.01,59278.5
+Live,4cell,4 cell_251024_3_A1,61.45,59912.3
+Live,4cell,4 cell_251024_6_A1,55.69,50978.2
+Live,4cell,4 cell_251126_3_A1,56.36,54734.7
+Live,4cell,4 cell_251203_1_A1,55.82,56565.4
+Live,4cell,4 cell_251203_4_A1,58.34,54684.1
+Live,4cell,4 cell_251203_f3_A1,62.28,58900.3
+Live,4cell,4 cell_251203_r15_A1,50.76,52582.1
+Live,8cell,8 cell_250711_14-5_A1,61.59,70412.7
+Live,8cell,8 cell_250711_7-4_A1,53.14,50420.5
+Live,8cell,8 cell_250909_3_AX,56.09,55377.7
+Live,8cell,8 cell_250909_5-1_AX,50.79,51494.9
+Live,8cell,8 cell_251022_1_A1,59.14,51303.1
+Live,8cell,8 cell_251022_1_A1_dup1,55.26,52589.8
+Live,8cell,8 cell_251022_6_A1,64.38,66867.9
+Live,8cell,8 cell_251022_9_A1,58.51,45723.0
+Live,8cell,8 cell_251024_18_A1,60.96,58145.0
+Live,8cell,8 cell_251024_5_A1,54.71,47823.6
+Live,8cell,8 cell_251203_3_A1,58.2,55085.7
+Live,8cell,8 cell_251203_f1_A1,52.36,49548.4
+Live,8cell,8 cell_251203_f20_A1,71.47,62802.3
+Live,8cell,8 cell_251203_f24_A1,59.23,60186.2
+Live,8cell,8 cell_251203_f4_A1,56.37,51185.1
+Live,8cell,8 cell_251203_f6_A1,58.42,49260.9
+Live,8cell,8 cell_251203_f8_A1,56.53,61425.2
+Live,8cell,8 cell_251203_f9_A1,62.87,54880.4
+Fixed,4cell,260206_4cell_04,49.29,38904.9
+Fixed,4cell,260206_4cell_05,54.43,46318.7
+Fixed,4cell,260206_4cell_06,53.6,48675.1
+Fixed,4cell,260206_4cell_11,55.03,45442.8
+Fixed,4cell,260206_4cell_15,56.82,45656.6
+Fixed,4cell,260206_4cell_16,53.06,39424.3
+Fixed,4cell,260206_4cell_17,59.69,38326.3
+Fixed,4cell,260206_4cell_18,48.43,39509.6
+Fixed,4cell,260206_4cell_19,52.59,40905.6
+Fixed,4cell,260214_4cell_1_AX,56.79,41216.3
+Fixed,8cell,260206_8cell_07,50.36,44392.3
+Fixed,8cell,260206_8cell_08,60.35,40419.7
+Fixed,8cell,260206_8cell_09,51.32,40347.1
+Fixed,8cell,260206_8cell_12,58.4,44374.7
+Fixed,8cell,260206_8cell_13,53.92,45520.8
+Fixed,8cell,260206_8cell_14,64.48,47923.6
+Fixed,8cell,260206_8cell_21,51.79,39394.2
+Fixed,8cell,260206_8cell_22,55.85,43226.6
+Fixed,8cell,260206_8cell_23,53.97,43095.0
+Fixed,8cell,260206_8cell_24,54.1,41487.5
+Fixed,8cell,260206_8cell_25,57.4,46638.4
+Fixed,12cell,260214_12cell_2_AX,51.69,46946.3
+Fixed,15cell,260214_15cell_3_AX,52.7,31048.8
+Fixed,15cell,260214_15cell_4_AX,50.95,31306.5
+Fixed,8cell,260214_8cell_5_AX,42.96,18940.0
+Fixed,8cell,260214_8cell_6_AX,57.02,44417.8
+Fixed,4cell,260214_4cell_7_AX,56.02,37811.3
+Fixed,11cell,260214_11cell_8_AX,51.09,38156.5
+Fixed,7cell,260214_7cell_9_AX,56.56,42195.2
+Fixed,8cell,260214_8cell_11_AX,51.26,48956.4
+Fixed,10cell,260214_10cell_12_AX,50.36,39026.1

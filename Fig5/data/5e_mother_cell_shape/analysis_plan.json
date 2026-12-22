@@ -1,0 +1,11 @@
+{
+  "recorded_before_feature_outcome_tests": true,
+  "scope": "All 79 finite Marchantia events plotted on slide 9, 10 embryos; preserve original event IDs and angle values.",
+  "outcome": "angle_sealed_deg: angle between real sister-cell wall and local embryo external surface; Marchantia equals angle_deg.",
+  "primary_features": ["outer_area_norm", "outer_normal_dispersion", "inward_depth_R", "taper_A85_A50", "radial_aspect", "volume_PCA_elongation"],
+  "feature_construction": "Reconstruct mother from union of existing sister meshes. External patch and inward axis use all mother exterior triangles without reference to division orientation. Inward means into the embryo, not the embryonic basal pole. Exact directed contour integration of the two closed daughter meshes gives the mother section area; preserve real concavities.",
+  "geometry_qc_amendment_before_association_tests": "Initial hull volume exceeded daughter-union volume by mean 15.75 percent, maximum 55.25 percent. Therefore use exact mother section areas for primary taper, and retain hull taper only as sensitivity. Association tests had not been run when amended. Analytic cube/pyramid section areas and numerical volume integration validate exact-section implementation.",
+  "tests": "Descriptive pooled Spearman; global ranks centered within embryos and correlated; two-sided within-embryo permutation 19999 draws; Holm correction over six primary metrics; embryo-cluster bootstrap interval and leave-one-embryo-out stability. Cluster sign-flip score sensitivity and alternative angle estimators. No causal conclusion.",
+  "sensitivity": ["exclude the single generation-5 event", "exclude any poorly matched or nonconvex mother envelope", "whole-exterior and radial angle definitions", "alternative taper section depths", "associations within inner-cell and no-inner-cell outcomes separately"],
+  "limitations": ["Only 10 independent embryos", "Mother shape reconstructed retrospectively from daughters, not predivision time series", "Original lineage inference reused, not independently reannotated", "Original inner-cell classification is a free-surface threshold, not necessarily strict total enclosure", "No measured nuclear positions", "Geometry measured at a single stage cannot establish causality"]
+}

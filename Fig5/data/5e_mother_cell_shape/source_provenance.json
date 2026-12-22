@@ -1,0 +1,80 @@
+{
+  "python": "<local>/python.exe",
+  "python_version": "3.13.14",
+  "original_measure_script": "<local>/02_measure_angles.py",
+  "original_angle_csv": "<local>/species_comparison_events.csv",
+  "meshes": [
+    {
+      "specimen": "Mp_Embryo_16cell_250711_13-5_A1",
+      "mesh": "<local>/16 cell_250711_13-5_A1.vtu",
+      "sha256": "1272c6722bff2b36b81f2623047f8498ebc7176623f94ab41f90bf9fdbfaed99",
+      "excluded_labels": [],
+      "lineage": "<local>/Mp_Embryo_16cell_250711_13-5_A1.json"
+    },
+    {
+      "specimen": "Mp_Embryo_16cell_250711_3-5_A1",
+      "mesh": "<local>/16 cell_250711_3-5_A1.vtu",
+      "sha256": "f9ead3602a398d3e83a8d155a20a3875ab4faeffdbe5047311e97afd77d6d36f",
+      "excluded_labels": [],
+      "lineage": "<local>/Mp_Embryo_16cell_250711_3-5_A1.json"
+    },
+    {
+      "specimen": "Mp_Embryo_16cell_250711_5-5_A1",
+      "mesh": "<local>/16 cell_250711_5-5_A1.vtu",
+      "sha256": "d8138ba17cc8b507b6daf50127cb5880a14bf6cee2bd907374b29db14197748a",
+      "excluded_labels": [],
+      "lineage": "<local>/Mp_Embryo_16cell_250711_5-5_A1.json"
+    },
+    {
+      "specimen": "Mp_Embryo_16cell_250711_6-5_A1",
+      "mesh": "<local>/16 cell_250711_6-5_A1_cleaned.vtu",
+      "sha256": "67ff43dcbcd52192e6db4ec3475f330672c52954581a95ef86fd497584c8f329",
+      "excluded_labels": [],
+      "lineage": "<local>/Mp_Embryo_16cell_250711_6-5_A1.json"
+    },
+    {
+      "specimen": "Mp_Embryo_16cell_250711_9-5_A1",
+      "mesh": "<local>/16 cell_250711_9-5_A1.vtu",
+      "sha256": "f0e07b0dd5b84530cfddb6318e6bea00221dc10605010f018f237f890a6e7c56",
+      "excluded_labels": [],
+      "lineage": "<local>/Mp_Embryo_16cell_250711_9-5_A1.json"
+    },
+    {
+      "specimen": "Mp_Embryo_16cell_251203_f15_A1",
+      "mesh": "<local>/16 cell_251203_f15_A1.vtu",
+      "sha256": "8611fba5ce760ea4fbe3edacf07f7a9ce7cd877093060a06fa0c70f33d0c117f",
+      "excluded_labels": [],
+      "lineage": "<local>/Mp_Embryo_16cell_251203_f15_A1.json"
+    },
+    {
+      "specimen": "Mp_Embryo_16cell_251203_f17_A1",
+      "mesh": "<local>/16 cell_251203_f17_A1.vtu",
+      "sha256": "fe0bb094717c64d12805e86df810348431de69201d759d187d3d5fe405cb3643",
+      "excluded_labels": [],
+      "lineage": "<local>/Mp_Embryo_16cell_251203_f17_A1.json"
+    },
+    {
+      "specimen": "Mp_Embryo_16cell_251203_f19_A1",
+      "mesh": "<local>/16 cell_251203_f19_A1_cleaned.vtu",
+      "sha256": "78ed3d879edf20d805a7eb83769b20ca22875b818cdf8cacccfc93d327ff13c9",
+      "excluded_labels": [],
+      "lineage": "<local>/Mp_Embryo_16cell_251203_f19_A1.json"
+    },
+    {
+      "specimen": "Mp_Embryo_16cell_251203_f21_A1",
+      "mesh": "<local>/16 cell_251203_f21_A1_cleaned.vtu",
+      "sha256": "b271891a88a7f9db37460cd68eda3e3964afe9d01c2d59270cf42fc659dfaf9c",
+      "excluded_labels": [],
+      "lineage": "<local>/Mp_Embryo_16cell_251203_f21_A1.json"
+    },
+    {
+      "specimen": "Mp_Embryo_16cell_251203_f27_A1",
+      "mesh": "<local>/16 cell_251203_f27_A1.vtu",
+      "sha256": "e4ad6703ccbe4c33561addad8f6715958dafea41fa8c1669dffdc52a5bd15673",
+      "excluded_labels": [
+        153
+      ],
+      "lineage": "<local>/Mp_Embryo_16cell_251203_f27_A1.json"
+    }
+  ]
+}

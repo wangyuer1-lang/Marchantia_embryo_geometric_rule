@@ -1,0 +1,15 @@
+metric,comparison,family,n_embryos,effect_median,CI_low,CI_high,statistic,P,test,P_Holm
+volume_ratio,MP inner minus no inner,Marchantia primary,7,-0.3036833916304834,-0.31144243995123005,-0.12523015357374856,0.0,0.015625,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.0625
+actual_distance_R,MP inner minus no inner,Marchantia primary,7,0.07034454739173836,-0.0385772861444969,0.11101370675598138,5.0,0.15625,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.21875
+radial_offset_R,MP inner minus no inner,Marchantia primary,7,0.197972136132353,0.09529538680232365,0.267356506530572,0.0,0.015625,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.0625
+wall_RMS_R,MP inner minus no inner,Marchantia primary,7,0.0165920978501744,-0.0005464583037206525,0.021811390371238804,4.0,0.109375,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.21875
+actual_distance_R,AT upper minus lower,Arabidopsis tiers,8,0.02880517959659873,-0.02609165517458975,0.15989507897901545,8.0,0.1953125,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.328125
+radial_offset_R,AT upper minus lower,Arabidopsis tiers,8,0.072395585717138,-0.01769594336560215,0.16089735401288124,6.0,0.109375,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.328125
+wall_RMS_R,AT upper minus lower,Arabidopsis tiers,8,-0.014952595528333341,-0.020021783447699865,0.007282393061092948,6.0,0.109375,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.328125
+radial_offset_R,MP_no vs zero,Directional tests,10,-0.00778216986337015,-0.031138845831725624,0.008909546387986324,17.0,0.322265625,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.322265625
+radial_offset_R,MP_inner vs zero,Directional tests,7,0.2023227846125249,0.0880894699319996,0.2694751030800153,0.0,0.015625,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.046875
+radial_offset_R,AT_upper vs zero,Directional tests,8,0.105044606171896,0.0618356170733895,0.19381284394715584,0.0,0.0078125,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.03125
+radial_offset_R,AT_lower vs zero,Directional tests,8,0.04256895513979283,-0.03074911202355075,0.0894267501692089,5.0,0.078125,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.15625
+inner_minus_outer_volume,MP inner vs outer daughters,Paired daughter volumes,7,-2703.3757253556114,-4207.621567575545,-1806.0029183519414,0.0,0.015625,"paired embryo median differences, exact two-sided signed-rank sign permutation",0.015625
+volume_ratio vs actual_distance_R,MP_no,Exploratory associations,10,-0.7454545454545454,,,,0.013330146315440054,Spearman across embryo medians,0.013330146315440054
+volume_ratio vs actual_distance_R,MP_inner,Exploratory associations,7,-0.9285714285714288,,,,0.00251947240379469,Spearman across embryo medians,0.00503894480758938

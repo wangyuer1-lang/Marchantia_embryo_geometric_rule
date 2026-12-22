@@ -1,0 +1,74 @@
+[
+  {
+    "specimen": "At_Embryo_16cell_Col0_570",
+    "n_cells": 16,
+    "n_divisions": 15,
+    "n_terminal_pairs": 8,
+    "converged": true,
+    "zone_constraints": "none",
+    "seconds": 2.1
+  },
+  {
+    "specimen": "At_Embryo_16cell_Col0_577",
+    "n_cells": 16,
+    "n_divisions": 15,
+    "n_terminal_pairs": 8,
+    "converged": true,
+    "zone_constraints": "none",
+    "seconds": 3.6
+  },
+  {
+    "specimen": "At_Embryo_16cell_Col0_595",
+    "n_cells": 16,
+    "n_divisions": 15,
+    "n_terminal_pairs": 8,
+    "converged": true,
+    "zone_constraints": "none",
+    "seconds": 2.1
+  },
+  {
+    "specimen": "At_Embryo_16cell_Col0_632",
+    "n_cells": 16,
+    "n_divisions": 15,
+    "n_terminal_pairs": 8,
+    "converged": true,
+    "zone_constraints": "none",
+    "seconds": 2.1
+  },
+  {
+    "specimen": "At_Embryo_16cell_Col0_654",
+    "n_cells": 16,
+    "n_divisions": 15,
+    "n_terminal_pairs": 8,
+    "converged": true,
+    "zone_constraints": "none",
+    "seconds": 1.9
+  },
+  {
+    "specimen": "At_Embryo_16cell_Col0_671",
+    "n_cells": 16,
+    "n_divisions": 15,
+    "n_terminal_pairs": 8,
+    "converged": true,
+    "zone_constraints": "none",
+    "seconds": 10.4
+  },
+  {
+    "specimen": "At_Embryo_16cell_Col_001",
+    "n_cells": 16,
+    "n_divisions": 15,
+    "n_terminal_pairs": 8,
+    "converged": true,
+    "zone_constraints": "none",
+    "seconds": 2.1
+  },
+  {
+    "specimen": "At_Embryo_16cell_Col_004",
+    "n_cells": 16,
+    "n_divisions": 15,
+    "n_terminal_pairs": 8,
+    "converged": true,
+    "zone_constraints": "none",
+    "seconds": 10.6
+  }
+]

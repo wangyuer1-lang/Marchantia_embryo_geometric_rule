@@ -1,0 +1,88 @@
+{
+  "n_events": 142,
+  "groups": {
+    "AT_lower": 32,
+    "AT_upper": 32,
+    "MP_inner": 18,
+    "MP_no": 60
+  },
+  "nearest_point_max_independent_error": 2.6645352591003757e-15,
+  "max_volume_difference_from_rounded_source": 0.04990841518565503,
+  "inner_containment_disagreements": [],
+  "axis_sign_disagreements": [
+    {
+      "event_id": "250711_3-5_A1:15|9",
+      "group": "MP_no",
+      "radial_offset_R": -0.002560724294876086,
+      "axis_wall_intersection_R": 0.3389748110152097
+    },
+    {
+      "event_id": "250711_9-5_A1:6|14",
+      "group": "MP_no",
+      "radial_offset_R": -0.0020831103856049724,
+      "axis_wall_intersection_R": 0.35446095894989227
+    },
+    {
+      "event_id": "251203_f27_A1:139|140",
+      "group": "MP_no",
+      "radial_offset_R": 0.003202000262887966,
+      "axis_wall_intersection_R": -0.4566921474556
+    }
+  ],
+  "alternative_axis_sign_changes": [
+    {
+      "event_id": "250711_3-5_A1:15|9",
+      "group": "MP_no",
+      "radial_offset_R": -0.002560724294876086,
+      "radial_offset_alt_axis_R": 0.005093075122597288
+    },
+    {
+      "event_id": "250711_5-5_A1:33|28",
+      "group": "MP_no",
+      "radial_offset_R": 0.024826201486561675,
+      "radial_offset_alt_axis_R": -0.0016630315200626318
+    },
+    {
+      "event_id": "250711_9-5_A1:1|3",
+      "group": "MP_no",
+      "radial_offset_R": 0.004350648480171953,
+      "radial_offset_alt_axis_R": -0.011362363503642246
+    },
+    {
+      "event_id": "250711_9-5_A1:6|14",
+      "group": "MP_no",
+      "radial_offset_R": -0.0020831103856049724,
+      "radial_offset_alt_axis_R": 0.0016041703625885634
+    },
+    {
+      "event_id": "251203_f15_A1:194|203",
+      "group": "MP_no",
+      "radial_offset_R": -0.0067628220194277805,
+      "radial_offset_alt_axis_R": 0.033728099946454454
+    },
+    {
+      "event_id": "251203_f15_A1:200|201",
+      "group": "MP_no",
+      "radial_offset_R": -0.008390285333225698,
+      "radial_offset_alt_axis_R": 0.04567958682864185
+    },
+    {
+      "event_id": "251203_f17_A1:22|29",
+      "group": "MP_no",
+      "radial_offset_R": 0.06279778313389417,
+      "radial_offset_alt_axis_R": -0.03767572018497195
+    },
+    {
+      "event_id": "251203_f17_A1:31|33",
+      "group": "MP_no",
+      "radial_offset_R": -0.0007954579424695064,
+      "radial_offset_alt_axis_R": 0.0039423908217252855
+    },
+    {
+      "event_id": "251203_f27_A1:139|140",
+      "group": "MP_no",
+      "radial_offset_R": 0.003202000262887966,
+      "radial_offset_alt_axis_R": -0.004831428283833825
+    }
+  ]
+}

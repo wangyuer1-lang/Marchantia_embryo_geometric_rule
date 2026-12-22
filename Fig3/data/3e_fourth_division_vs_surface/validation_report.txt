@@ -1,0 +1,48 @@
+==========================================================================
+1. OUTWARD-NORMAL ORIENTATION CHECK
+==========================================================================
+  Col0_570     exterior tri= 16417  mean(n.r)=+0.902  frac outward=0.993
+  Col0_577     exterior tri= 19899  mean(n.r)=+0.905  frac outward=0.994
+  Col0_595     exterior tri= 14327  mean(n.r)=+0.916  frac outward=0.995
+  Col0_632     exterior tri= 16790  mean(n.r)=+0.926  frac outward=0.999
+  Col0_654     exterior tri= 15523  mean(n.r)=+0.743  frac outward=0.905
+  Col0_671     exterior tri= 15982  mean(n.r)=+0.930  frac outward=0.998
+  Col_001      exterior tri= 12728  mean(n.r)=+0.919  frac outward=0.998
+  Col_004      exterior tri= 15342  mean(n.r)=+0.919  frac outward=0.997
+
+==========================================================================
+2. ESTIMATOR AGREEMENT (last-division events, n=64)
+==========================================================================
+  local surface patch vs whole mother patch      median|diff|= 0.00 deg  p90= 0.30  max= 2.85  r=0.9993
+  local surface patch vs outer daughter's own free surface median|diff|= 3.78 deg  p90= 8.51  max=10.37  r=0.9882
+  local surface patch vs radial direction        median|diff|= 8.45 deg  p90=12.92  max=18.83  r=0.4296
+  wall PCA normal vs area-weighted wall normal   median|diff|= 0.89 deg  p90= 2.21  max= 5.60  r=0.9904
+  wall PCA vs area-weighted normal, direct angle between them: median=1.61 deg  max=5.62 deg
+  binary call (45 deg) agrees with primary using angle_surface_whole_deg     : 100.0%
+  binary call (45 deg) agrees with primary using angle_outer_daughter_deg    : 100.0%
+  binary call (45 deg) agrees with primary using angle_radial_deg            : 100.0%
+  binary call (45 deg) agrees with primary using angle_wall_meannormal_deg   : 100.0%
+
+==========================================================================
+3. INDEPENDENT CROSS-CHECK: does the division bury a daughter?
+==========================================================================
+  A periclinal wall separates an outer from an inner daughter, so the
+  inner daughter loses its exterior surface. This is measured from the
+  mesh alone and never enters the angle calculation.
+             count  min     50%     max
+orientation                            
+periclinal    64.0  0.0  0.0652  0.2232
+
+  events with a buried daughter (exterior fraction < 0.05): 28 of 64
+    their angles: median=3.1 deg, range 0.6-10.8
+    the rest    : median=22.3 deg, range 3.6-28.0
+    completely separated by angle: False  (the ranges overlap)
+    Mann-Whitney U=14, p=3.48e-11
+
+==========================================================================
+4. SENSITIVITY TO THE LOCAL-PATCH RADIUS
+==========================================================================
+  radius  0.5 x mother radius: median|diff|=43.55 deg  p90=59.75  binary call unchanged in 42.2%
+  radius 0.75 x mother radius: median|diff|= 4.65 deg  p90=19.67  binary call unchanged in 85.9%
+  radius  1.5 x mother radius: median|diff|= 0.00 deg  p90= 0.29  binary call unchanged in 100.0%
+  radius  2.0 x mother radius: median|diff|= 0.00 deg  p90= 0.29  binary call unchanged in 100.0%

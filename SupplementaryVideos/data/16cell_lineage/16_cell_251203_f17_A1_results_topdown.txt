@@ -1,0 +1,26 @@
+Cell Lineage Tree Results (top-down division-ring)
+==================================================
+
+Round 1 (8 divisions):
+  37: 24 + 25    ring=0.9886  vr=0.630
+  38: 23 + 20    ring=0.9250  vr=0.448
+  40: 18 + 28    ring=0.9894  vr=0.750
+  41: 32 + 27    ring=0.9852  vr=0.969
+  44: 29 + 22    ring=0.8155  vr=0.628
+  45: 31 + 33    ring=0.9675  vr=0.915
+  47: 19 + 21    ring=0.9913  vr=0.974
+  48: 30 + 26    ring=0.9886  vr=0.550
+
+Round 2 (4 divisions):
+  36: 37 + 38    ring=0.9893  vr=0.784
+  39: 40 + 41    ring=0.9933  vr=0.783
+  43: 44 + 45    ring=0.9851  vr=0.830
+  46: 47 + 48    ring=0.9834  vr=0.863
+
+Round 3 (2 divisions):
+  35: 36 + 39    ring=0.9955  vr=0.762
+  42: 43 + 46    ring=0.9960  vr=0.941
+
+Round 4 (1 divisions):
+  34: 35 + 42    ring=0.9962  vr=0.895
+

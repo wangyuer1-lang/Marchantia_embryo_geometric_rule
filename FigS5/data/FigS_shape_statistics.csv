@@ -1,0 +1,6 @@
+parameter,column,n_inner,n_no_inner,median_inner,median_no_inner,p_mann_whitney,p_within_embryo_permutation,p_permutation_holm,embryos_with_both_outcomes
+Outer-surface area,outer_area_norm,18,60,2.17741,2.46119,0.000118893,5e-05,0.00025,7
+Radial depth-to-width ratio,radial_aspect,18,60,0.812958,0.645468,1.90847e-05,0.0002,0.0004,7
+Mother-cell elongation,volume_PCA_elongation,18,60,1.44623,1.85609,0.000182807,5e-05,0.00025,7
+Outer-surface curvature,outer_normal_dispersion,18,60,0.184657,0.225276,0.00151181,5e-05,0.00025,7
+Inner-tip taper (not plotted),taper_A85_A50,18,60,0.151406,0.123483,0.0332729,0.18125,0.18125,7

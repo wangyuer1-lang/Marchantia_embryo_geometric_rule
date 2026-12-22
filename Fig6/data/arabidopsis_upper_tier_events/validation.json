@@ -1,0 +1,11 @@
+{
+  "source_files_and_meshes_unchanged": true,
+  "arabidopsis_upper_only": true,
+  "arabidopsis_events": 32,
+  "arabidopsis_embryos": 8,
+  "marchantia_generation4_only": true,
+  "marchantia_events": 78,
+  "marchantia_embryos": 10,
+  "main_figure_visually_checked": true,
+  "original_analyses_preserved": true
+}

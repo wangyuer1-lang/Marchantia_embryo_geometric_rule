@@ -1,0 +1,36 @@
+Division plane vs outer (epidermal) surface - Arabidopsis 16-cell embryos
+==========================================================================
+embryos            : 8
+division events    : 64  (last division of each cell, 8->16)
+angle convention   : 0 deg = plane parallel to epidermis (PERICLINAL)
+                     90 deg = plane perpendicular to it   (ANTICLINAL)
+
+median angle       : 14.4 deg   (IQR 3.4-22.8, range 0.6-28.0)
+
+three-way call (<30 / 30-60 / >60 deg)
+  periclinal    64  (100.0%)   median  14.4 deg
+  oblique        0  ( 0.0%)   median   nan deg
+  anticlinal     0  ( 0.0%)   median   nan deg
+
+independent check - divisions that bury a daughter (exterior fraction < 0.05)
+  buried      28  angles 0.6-10.8 deg
+  not buried  36  angles 3.6-28.0 deg
+  the two groups OVERLAP in angle, so burial does not track the angle here
+
+per embryo
+   short  n_divisions  n_periclinal  n_oblique  n_anticlinal  n_buries_daughter  median_angle  min_angle  max_angle
+Col0_570            8             8          0             0                  4          15.8        1.5       28.0
+Col0_577            8             8          0             0                  4          11.5        0.6       22.4
+Col0_595            8             8          0             0                  4          13.2        1.4       24.8
+Col0_632            8             8          0             0                  4          14.4        3.1       26.1
+Col0_654            8             8          0             0                  0          13.8        3.6       28.0
+Col0_671            8             8          0             0                  4          13.2        2.2       22.2
+ Col_001            8             8          0             0                  4          13.3        2.2       25.6
+ Col_004            8             8          0             0                  4          12.9        2.2       27.0
+
+supplementary - position of the wall along PC1 of the embryo (-1 narrow pole ... +1 broad pole; polarity NOT apical-basal)
+  PC1 anisotropy (sqrt of the eigenvalue ratio, 1.0 = isotropic): median 1.08
+  periclinal   median -0.00   IQR -0.37 to +0.38
+  oblique      median +nan   IQR +nan to +nan
+  anticlinal   median +nan   IQR +nan to +nan
+  buried vs not buried: Mann-Whitney U=551, p=0.529

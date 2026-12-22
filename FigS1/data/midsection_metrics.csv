@@ -1,0 +1,65 @@
+group,embryo,mesh,ratio,solidity,area_um2
+Live 2-cell,2 cell_250407_1_A1,2 cell_250407_1_A1.vtu,1.0854,0.9997,1441.0
+Live 2-cell,2 cell_250407_3_A1,2 cell_250407_3_A1.vtu,1.0057,0.9997,1345.6
+Live 2-cell,2 cell_250407_4_A1,2 cell_250407_4_A1.vtu,1.0864,0.9994,1413.5
+Live 2-cell,2 cell_250407_5_A1,2 cell_250407_5_A1.vtu,1.1503,0.995,1022.3
+Live 2-cell,2 cell_250627_7_A1,2 cell_250627_7_A1.vtu,1.0007,0.9992,1286.8
+Live 2-cell,2 cell_250707_1_A1,2 cell_250707_1_A1.vtu,1.0224,0.9993,1445.9
+Live 2-cell,2 cell_250711_1-2_A1,2 cell_250711_1-2_A1.vtu,1.0875,0.9991,1436.3
+Live 2-cell,2 cell_250711_1-4_A1,2 cell_250711_1-4_A1.vtu,1.1309,0.9991,1698.4
+Live 2-cell,2 cell_250711_1_A1,2 cell_250711_1_A1.vtu,1.0733,0.9983,1387.5
+Live 2-cell,2 cell_250711_2-4_A1,2 cell_250711_2-4_A1.vtu,1.0384,0.9994,1410.8
+Live 2-cell,2 cell_250711_2-6_A1,2 cell_250711_2-6_A1.vtu,1.084,0.9995,1531.7
+Live 2-cell,2 cell_250711_3-4_A1,2 cell_250711_3-4_A1.vtu,1.0637,0.9991,1538.7
+Live 2-cell,2 cell_250711_4-2_A1,2 cell_250711_4-2_A1.vtu,1.0597,0.9967,1405.8
+Live 2-cell,2 cell_250711_5-3_A1,2 cell_250711_5-3_A1.vtu,1.0442,0.9993,1363.3
+Live 2-cell,2 cell_250711_6-2_A1,2 cell_250711_6-2_A1.vtu,1.0636,0.9994,1536.2
+Live 2-cell,2 cell_250909_1_AX,2 cell_250909_1_AX.vtu,1.082,0.9973,1527.2
+Live 2-cell,2 cell_251018_1_A1,2 cell_251018_1_A1.vtu,1.0891,0.9996,1499.7
+Live 2-cell,2 cell_251018_2_A1,2 cell_251018_2_A1.vtu,1.0522,0.9993,1425.2
+Live 2-cell,2 cell_251018_4_A1,2 cell_251018_4_A1.vtu,1.0429,0.9989,1436.3
+Live 2-cell,2 cell_251018_9_A1,2 cell_251018_9_A1.vtu,1.0774,0.9988,1631.4
+Live 2-cell,2 cell_251024_11_A1,2 cell_251024_11_A1.vtu,1.0039,0.9993,1407.5
+Live 2-cell,2 cell_251024_13_A1,2 cell_251024_13_A1.vtu,1.1133,0.9976,1607.7
+Live 2-cell,2 cell_251024_16_A1,2 cell_251024_16_A1.vtu,1.1172,0.9988,1449.4
+Live 2-cell,2 cell_251024_19_A1,2 cell_251024_19_A1.vtu,1.0396,0.9998,1475.1
+Live 2-cell,2 cell_251126_2_A1,2 cell_251126_2_A1.vtu,1.1246,0.9995,1435.5
+Live 2-cell,2 cell_251126_4_A1,2 cell_251126_4_A1.vtu,1.0012,0.9982,1882.4
+Live 2-cell,2 cell_251202_1_A1,2 cell_251202_1_A1.vtu,1.0916,0.9993,1473.0
+Live 2-cell,2 cell_251202_4_A1,2 cell_251202_4_A1.vtu,1.0956,0.9989,1473.3
+Live 2-cell,2 cell_251202_5_A1,2 cell_251202_5_A1.vtu,1.0605,0.9992,1645.0
+Live 4-cell,4 cell_250711_10-2_A1,4 cell_250711_10-2_A1.vtu,1.0107,0.9998,1601.4
+Live 4-cell,4 cell_250711_2_A1,4 cell_250711_2_A1.vtu,1.0308,0.9989,1465.5
+Live 4-cell,4 cell_250711_3-2_A1,4 cell_250711_3-2_A1.vtu,1.1196,0.9991,1478.9
+Live 4-cell,4 cell_250711_4-4_A1,4 cell_250711_4-4_A1.vtu,1.1692,0.9996,1673.6
+Live 4-cell,4 cell_250711_4_A1,4 cell_250711_4_A1.vtu,1.0374,0.9998,1455.2
+Live 4-cell,4 cell_250711_6-4_A1,4 cell_250711_6-4_A1.vtu,1.0363,0.9991,1527.0
+Live 4-cell,4 cell_250711_8-4_A1,4 cell_250711_8-4_A1.vtu,1.0477,1.0,1471.8
+Live 4-cell,4 cell_250909_4-2_AX,4 cell_250909_4-2_AX.vtu,1.0336,0.9996,1366.4
+Live 4-cell,4 cell_250909_5-2_AX,4 cell_250909_5-2_AX.vtu,1.0531,0.9996,1392.7
+Live 4-cell,4 cell_251022_4_A1,4 cell_251022_4_A1.vtu,1.0725,0.9998,1708.9
+Live 4-cell,4 cell_251022_7_A1,4 cell_251022_7_A1.vtu,1.0096,0.9966,1424.8
+Live 4-cell,4 cell_251024_12_A1,4 cell_251024_12_A1.vtu,1.1378,0.9992,1912.9
+Live 4-cell,4 cell_251024_14_A1,4 cell_251024_14_A1.vtu,1.0497,0.9993,1694.7
+Live 4-cell,4 cell_251024_15_A1,4 cell_251024_15_A1.vtu,1.0175,0.9993,1508.3
+Live 4-cell,4 cell_251024_17_A1,4 cell_251024_17_A1.vtu,1.0061,0.9997,1549.4
+Live 4-cell,4 cell_251024_1_A1,4 cell_251024_1_A1.vtu,1.1175,0.9989,1838.3
+Live 4-cell,4 cell_251024_2_A1,4 cell_251024_2_A1.vtu,1.0245,0.9987,1621.9
+Live 4-cell,4 cell_251024_3_A1,4 cell_251024_3_A1.vtu,1.0486,0.9991,1609.7
+Live 4-cell,4 cell_251024_6_A1,4 cell_251024_6_A1.vtu,1.0411,0.9997,1526.8
+Live 4-cell,4 cell_251126_3_A1,4 cell_251126_3_A1.vtu,1.0714,0.9994,1541.0
+Live 4-cell,4 cell_251203_1_A1,4 cell_251203_1_A1.vtu,1.1458,0.9997,1581.1
+Live 4-cell,4 cell_251203_4_A1,4 cell_251203_4_A1.vtu,1.0205,0.9996,1549.0
+Live 4-cell,4 cell_251203_f3_A1,4 cell_251203_f3_A1.vtu,1.0291,0.9963,1543.1
+Live 4-cell,4 cell_251203_r15_A1,4 cell_251203_r15_A1.vtu,1.0603,0.9989,1626.8
+Fixed 4-cell,260206_4cell_02_AX,4cell-1.ply,1.2103,0.9971,1240.8
+Fixed 4-cell,260206_4cell_04_AX,4cell-2.ply,1.0793,0.9994,1168.2
+Fixed 4-cell,260206_4cell_05_AX,4cell-3.ply,1.1595,0.9995,1291.3
+Fixed 4-cell,260206_4cell_06_AX,4cell-4.ply,1.1517,0.9997,1395.7
+Fixed 4-cell,260206_4cell_11_AX,4cell-6.ply,1.1861,0.9994,1374.1
+Fixed 4-cell,260206_4cell_15_AX,4cell-7.ply,1.1022,0.9971,1281.8
+Fixed 4-cell,260206_4cell_16_AX,4cell-8.ply,1.0581,0.9988,1139.7
+Fixed 4-cell,260206_4cell_17_AX,4cell-9.ply,1.2409,0.9984,991.2
+Fixed 4-cell,260206_4cell_18_AX,4cell-10.ply,1.2223,0.9991,1289.2
+Fixed 4-cell,260206_4cell_19_AX,4cell_19.ply,1.0575,0.9995,1201.9
+Fixed 4-cell,260214_4cell_1_AX,4cell-11.ply,1.2034,0.9992,1134.4

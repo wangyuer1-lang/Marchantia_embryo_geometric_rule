@@ -1,0 +1,8 @@
+{
+  "17": {
+    "embryo_z_um": 1.0,
+    "embryo_label_sha256": "f773494db303478c9529137ef9662714716594885d75657744f4e489733c6a39",
+    "source": "260206_wtaf6d_T0,Z61,zo3.2,512,dw3.2,av1,la10.0,947.nd2; voxel size 0.28472379568615164 x 0.28472379568615164 x 1.0 um; 61 Z slices. The corresponding crop.tif matches channel 1 at crop origin (71,113), with Pearson r=0.934-0.993 at five sampled depths. See sample17_calibration_evidence.json.",
+    "note": "The cavity is already resampled to 214 isotropic slices at approximately 0.2847238 um. The embryo label retains 61 original Z slices and has missing ImageJ Z spacing. Apply recovered Z calibration for analysis only; do not modify input TIFFs."
+  }
+}

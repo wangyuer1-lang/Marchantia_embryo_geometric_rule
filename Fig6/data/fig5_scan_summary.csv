@@ -1,0 +1,5 @@
+group,centroid_theta_obs,centroid_theta_min,centroid_dtheta,centroid_dphi,wallcentre_dtheta,wallcentre_dphi,centroid_angle_deg
+AT_lower,15.1,66.9,51.4,71.1,49.5,71.0,62.6
+AT_upper,3.3,71.0,68.1,51.5,69.8,50.9,71.7
+MP_inner,8.1,68.9,58.1,39.6,1.7,24.9,67.6
+MP_no,75.5,74.4,5.4,9.7,2.9,2.0,14.2

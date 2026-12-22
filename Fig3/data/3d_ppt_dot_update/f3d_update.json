@@ -1,0 +1,294 @@
+{
+"recolour": [
+{
+"shape": "5_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "6_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "7_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "8_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "9_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "10_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "11_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "12_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "25_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "26_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "27_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "28_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "33_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "34_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "35_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "36_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "45_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "46_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "47_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "48_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "53_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "54_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "55_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "56_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "57_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "58_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "59_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "60_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "61_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "62_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "63_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "64_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "65_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "66_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "67_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "68_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "73_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "74_scatter_dot",
+"to": "Epibasal"
+},
+{
+"shape": "75_scatter_dot",
+"to": "Hypobasal"
+},
+{
+"shape": "76_scatter_dot",
+"to": "Hypobasal"
+}
+],
+"new_at": [
+{
+"cx": 7.074793585798382,
+"cy": 13.506989128560182
+},
+{
+"cx": 7.271731593035603,
+"cy": 13.66552747161466
+},
+{
+"cx": 6.812189369566516,
+"cy": 13.737926455411424
+},
+{
+"cx": 7.37421395868111,
+"cy": 13.642162384024752
+},
+{
+"cx": 7.295035756812761,
+"cy": 13.570096389604327
+},
+{
+"cx": 7.2437865055549215,
+"cy": 13.6424589374379
+},
+{
+"cx": 7.4197976648318615,
+"cy": 13.463655836234867
+},
+{
+"cx": 6.98840792337257,
+"cy": 13.47482955509223
+},
+{
+"cx": 7.388664008682899,
+"cy": 13.447867544751986
+},
+{
+"cx": 7.260301416465432,
+"cy": 13.614833441346663
+},
+{
+"cx": 7.267831281068964,
+"cy": 13.449951953886366
+},
+{
+"cx": 7.429182835220634,
+"cy": 13.608580474323125
+},
+{
+"cx": 7.045095323050674,
+"cy": 13.869104271073757
+},
+{
+"cx": 7.3497112940452425,
+"cy": 13.598886680874042
+},
+{
+"cx": 7.133384228543285,
+"cy": 13.88869306814409
+},
+{
+"cx": 6.76564348396411,
+"cy": 14.041797041183463
+},
+{
+"cx": 7.3161904107954605,
+"cy": 13.882138107347036
+},
+{
+"cx": 6.868454429919389,
+"cy": 13.580972850801631
+},
+{
+"cx": 7.4009617317558485,
+"cy": 13.617912162332148
+},
+{
+"cx": 7.222995572364738,
+"cy": 13.818529503129998
+},
+{
+"cx": 7.181429164223709,
+"cy": 13.452328130081307
+},
+{
+"cx": 6.884397308170448,
+"cy": 13.707100224514289
+},
+{
+"cx": 7.343425558214841,
+"cy": 13.477866839738784
+},
+{
+"cx": 7.282139705274954,
+"cy": 13.705502981835929
+},
+{
+"cx": 6.806634278927446,
+"cy": 13.75881962305759
+},
+{
+"cx": 7.408894194249558,
+"cy": 13.523062299645785
+},
+{
+"cx": 7.01635687652514,
+"cy": 13.982650899532928
+},
+{
+"cx": 7.083106999674915,
+"cy": 13.645688189299156
+},
+{
+"cx": 7.380810834669242,
+"cy": 13.764399669061154
+},
+{
+"cx": 7.279734100384211,
+"cy": 13.929525366892975
+},
+{
+"cx": 7.19815289968443,
+"cy": 14.047323928433762
+},
+{
+"cx": 7.253638263122969,
+"cy": 13.450951995890978
+}
+]
+}
